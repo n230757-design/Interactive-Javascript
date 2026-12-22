@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Campus Canteen Ordering System</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <h1>Campus Canteen</h1>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#variables">Variables</a>
+      <a href="#functions">Functions</a>
+      <a href="#events">Events</a>
+      <a href="#triggers">Event Triggers</a>
+      <a href="#popups">Popups</a>
+      <a href="#menu">Food Menu</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <div>
+        <p class="eyebrow">WELCOME TO OUR CAMPUS</p>
+        <h2>Fresh Food. Easy Ordering.</h2>
+        <p>Explore the menu, add your favourite food to the cart and place your order.</p>
+        <a class="primary-link" href="#menu">Explore Menu</a>
+      </div>
+    </section>
+
+    <section id="variables" class="section">
+      <h2>Module 1: JavaScript Variables and Scope</h2>
+      <p>Demonstrates <code>var</code>, <code>let</code>, <code>const</code>, global, function, block and lexical scope.</p>
+      <button id="scopeBtn">Explore Variable Scope</button>
+      <p id="scopeOutput" class="output">Click the button to see the result.</p>
+    </section>
+
+    <section id="functions" class="section">
+      <h2>Module 2: JavaScript Functions</h2>
+      <p>Demonstrates function declaration, function expression, arrow function, anonymous function and IIFE.</p>
+      <div class="button-row">
+        <button id="declarationBtn">Function Declaration</button>
+        <button id="expressionBtn">Function Expression</button>
+        <button id="arrowBtn">Arrow Function</button>
+        <button id="anonymousBtn">Anonymous Function</button>
+        <button id="iifeBtn">Run IIFE</button>
+      </div>
+      <p id="functionOutput" class="output">Click any button to execute a function.</p>
+    </section>
+
+    <section id="events" class="section">
+      <h2>Module 3: JavaScript Events</h2>
+      <p>Try the mouse, keyboard and form events below.</p>
+      <div id="mouseBox" class="demo-box">Move your mouse over this box, then click or double-click it.</div>
+      <label for="searchFood">Keyboard/input event demo</label>
+      <input id="searchFood" type="text" placeholder="Type a food name">
+      <p id="eventOutput" class="output">Event results appear here.</p>
+      <form id="demoForm">
+        <label for="studentName">Form event demo</label>
+        <input id="studentName" type="text" placeholder="Enter your name" required>
+        <button type="submit">Test Form Submit</button>
+      </form>
+    </section>
+
+    <section id="triggers" class="section">
+      <h2>Module 4: Event Triggers and Event Handling</h2>
+      <p>Demonstrates inline handling, DOM event property, add/removeEventListener, click(), dispatchEvent() and CustomEvent.</p>
+      <div class="button-row">
+        <button onclick="inlineMessage()">Inline Event</button>
+        <button id="domBtn">DOM Event Property</button>
+        <button id="listenerBtn">addEventListener</button>
+        <button id="removeListenerBtn">Remove Event Listener</button>
+        <button id="autoAddBtn">Auto Add to Cart</button>
+        <button id="customEventBtn">Generate Custom Event</button>
+      </div>
+      <p id="triggerOutput" class="output">Try the event trigger buttons.</p>
+    </section>
+
+    <section id="popups" class="section">
+      <h2>Module 5: JavaScript Popup Boxes</h2>
+      <p>Try the three browser popup boxes.</p>
+      <div class="button-row">
+        <button id="alertBtn">Alert Box</button>
+        <button id="confirmBtn">Confirm Order</button>
+        <button id="promptBtn">Enter Customer Name</button>
+      </div>
+      <p id="popupOutput" class="output">Popup results appear here.</p>
+    </section>
+
+    <section id="menu" class="section">
+      <h2>Food Menu</h2>
+      <p>Select your favourite items and add them to your cart.</p>
+      <div id="foodGrid" class="food-grid"></div>
+
+      <div class="cart-panel">
+        <h2>Your Shopping Cart</h2>
+        <div id="cartItems"><p>Your cart is empty.</p></div>
+        <div class="bill">
+          <p>Subtotal: <strong id="subtotal">₹0.00</strong></p>
+          <p>Discount (10%): <strong id="discount">₹0.00</strong></p>
+          <p>GST (5% after discount): <strong id="gst">₹0.00</strong></p>
+          <h3>Final Total: <span id="finalTotal">₹0.00</span></h3>
+        </div>
+        <div class="button-row">
+          <button id="placeOrderBtn" class="success-btn">Place Order</button>
+          <button id="clearCartBtn" class="secondary-btn">Clear Cart</button>
+        </div>
+        <p id="orderOutput" class="output">Your order status will appear here.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Campus Canteen Ordering System</p>
+  </footer>
+</body>
+</html>
