@@ -173,3 +173,57 @@ footer {
   .section { margin: 16px 10px; padding: 20px; }
   .hero { padding: 55px 7%; }
 }
+
+
+/* WT LAB TASK 03 EXTENSION: JavaScript library effects */
+
+/* Keep the particle animation inside the home section. */
+.hero {
+  position: relative;
+  overflow: hidden;
+}
+
+#particles-js {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 0;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 1;
+}
+
+#typingText {
+  min-height: 1.25em;
+}
+
+/* Vanilla Tilt food card styling */
+.food-card {
+  transform-style: preserve-3d;
+  will-change: transform;
+  transition: box-shadow 0.25s ease;
+}
+
+.food-card:hover {
+  box-shadow: 0 12px 25px rgba(23, 59, 50, 0.16);
+}
+
+.food-card .food-emoji,
+.food-card h3,
+.food-card .price,
+.food-card button {
+  transform: translateZ(25px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #particles-js {
+    display: none;
+  }
+
+  html {
+    scroll-behavior: auto;
+  }
+}
