@@ -5,7 +5,6 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Campus Canteen Ordering System</title>
   <link rel="stylesheet" href="style.css">
-  <script src="script.js" defer></script>
 </head>
 <body>
   <header class="topbar">
@@ -20,12 +19,12 @@
       <a href="#menu">Food Menu</a>
     </nav>
   </header>
-
   <main>
     <section id="home" class="hero">
-      <div>
+      <div id="particles-js"></div>
+      <div class="hero-content">
         <p class="eyebrow">WELCOME TO OUR CAMPUS</p>
-        <h2>Fresh Food. Easy Ordering.</h2>
+        <h2 id="typingText"></h2>
         <p>Explore the menu, add your favourite food to the cart and place your order.</p>
         <a class="primary-link" href="#menu">Explore Menu</a>
       </div>
@@ -114,7 +113,13 @@
   </main>
 
   <footer>
-    <p>Campus Canteen Ordering System</p>
+    <p>Campus Canteen Ordering System | Web Technology Lab Task 03</p>
   </footer>
+
+  <!-- JavaScript Libraries for WT Lab Task 03 Extension -->
+  <script src="https://unpkg.com/typewriter-effect@2.18.2/dist/core.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.8.1/vanilla-tilt.min.js"></script>
+  <script src="script.js"></script>
 </body>
 </html>
